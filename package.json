@@ -1,0 +1,32 @@
+{
+  "name": "sadiq-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "clean": "node -e \"const fs=require('fs');['.next','out','dist','server.js'].forEach(p=>fs.rmSync(p,{recursive:true,force:true}))\"",
+    "lint": "tsc --noEmit && eslint ."
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "eslint-config-next": "15",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "next": "15",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "resend": "^6.41.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.25.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.8.0"
+  }
+}    
