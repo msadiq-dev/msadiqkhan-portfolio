@@ -33,7 +33,7 @@ export function ProfilePhoto({ name }: ProfilePhotoProps) {
             priority
             sizes="(min-width: 640px) 180px, 140px"
             referrerPolicy="no-referrer"
-            className="object-cover object-[center_15%]"
+            className="object-cover object-[center_18%]"
             onError={() => setHasError(true)}
           />
         ) : (
