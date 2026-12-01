@@ -26,18 +26,16 @@ export function ProfilePhoto({ name }: ProfilePhotoProps) {
         }`}
       >
         {!hasError ? (
-          <div className="absolute inset-x-0 top-[4%] bottom-0">
-            <Image
-              src="/profile.jpg"
-              alt={`Portrait of ${name}`}
-              fill
-              priority
-              sizes="(min-width: 640px) 180px, 140px"
-              referrerPolicy="no-referrer"
-              className="object-cover object-[center_top]"
-              onError={() => setHasError(true)}
-            />
-          </div>
+          <Image
+            src="/profile.jpg"
+            alt={`Portrait of ${name}`}
+            fill
+            priority
+            sizes="(min-width: 640px) 180px, 140px"
+            referrerPolicy="no-referrer"
+            className="object-cover object-[center_10%]"
+            onError={() => setHasError(true)}
+          />
         ) : (
           <div
             role="img"
