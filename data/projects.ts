@@ -40,7 +40,7 @@ export const projects: Project[] = [
     meta: "E-commerce & Business Management System (2026)",
     summary:
       "Furniture store with storefront, cart, checkout and staff dashboard.",
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "n8n"],
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Nodemailer"],
     highlights: [
       "Catalogue, filters, cart and guest checkout (cash on delivery or bank transfer) with server-side price validation.",
       "Dashboard for orders, products, inventory, suppliers and supplier invoices; five staff roles enforced by Row Level Security and database functions.",
