@@ -45,7 +45,7 @@ export const projects: Project[] = [
       "Catalogue, filters, cart and guest checkout (cash on delivery or bank transfer) with server-side price validation.",
       "Dashboard for orders, products, inventory, suppliers and supplier invoices; five staff roles enforced by Row Level Security and database functions.",
       "Atomic order and stock handling in Postgres (no overselling); invoice review and goods-receipt flow.",
-      "Optional n8n workflows for order notifications, invoice data extraction and low-stock alerts.",
+      "Automatic email notifications with Nodemailer (Gmail SMTP): staff alert and customer confirmation for every new order, plus a daily low-stock summary email sent by a scheduled Vercel Cron job.",
     ],
     liveUrl: "https://artisan-furniture-rose.vercel.app/",
     githubUrl: "",

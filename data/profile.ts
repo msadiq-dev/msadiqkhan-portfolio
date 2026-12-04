@@ -35,7 +35,7 @@ export const profile: Profile = {
     "I build full-stack web applications and automate business processes with n8n and AI.",
   heroButtons: ["View Projects", "Download CV", "Contact Me"],
   about:
-    "Computer Science graduate from the University of Peshawar (2026, Batch 2025) with hands-on experience in full-stack web development and AI automation. Builds responsive web applications with MongoDB, Express.js, React.js and Node.js, and designs n8n workflows that connect applications through APIs and integrate AI tools to automate repetitive tasks. Enjoys solving practical problems through code and is looking for opportunities to contribute to real-world projects. Based in Peshawar, Khyber Pakhtunkhwa, Pakistan.",
+    "I am a Computer Science graduate from the University of Peshawar (Batch 25, graduated 2026) with hands-on experience in full-stack web development and AI automation. I build responsive web applications with MongoDB, Express.js, React.js and Node.js, and design n8n workflows that connect applications through APIs and integrate AI tools to automate repetitive tasks. I enjoy solving practical problems through code and am looking for opportunities to contribute to real-world projects. I am based in Peshawar, Khyber Pakhtunkhwa, Pakistan.",
   contact: {
     email: "msadiqkhan703@gmail.com",
     phoneDisplay: "+92 316 9803732",
