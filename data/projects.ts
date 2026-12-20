@@ -50,9 +50,33 @@ export const projects: Project[] = [
     liveUrl: "https://artisan-furniture-rose.vercel.app/",
     githubUrl: "",
   },
-  // Add a third project here when ready:
+    {
+    slug: "al-kareem",
+    title: "AL-Kareem",
+    meta: "Electronics Store & Online Installment (Kist) Management System (2026)",
+    summary:
+      "Electronics, bikes and appliances store with online installment applications, kist payment tracking and AI assistants.",
+    techStack: [
+      "Next.js",
+      "MongoDB Atlas",
+      "Mongoose",
+      "Plain CSS",
+      "Cloudinary",
+      "Claude API",
+    ],
+    highlights: [
+      "Product catalogue with search, filters and a live installment calculator showing cash price, advance, monthly kist and total payable.",
+      "Online installment application with applicant and guarantor details and CNIC/bill document uploads; admin approves or rejects and marks delivery, which generates the full kist schedule.",
+      "Customers pay each kist via JazzCash, Easypaisa or bank transfer and upload a screenshot with the transaction ID; admin verifies it, and the system blocks duplicate transaction IDs and issues receipts.",
+      "Admin panel with KPIs, overdue list with one-click WhatsApp reminders, daily cron job for overdue kists, reports and CSV export.",
+      "AI assistants (advisory only, admin makes final decisions): multilingual chatbot, natural-language search, payment screenshot reader, document quality check and reminder writer.",
+    ],
+    liveUrl: "https://al-sadie.vercel.app/",
+    githubUrl: "",
+  },
+  // Add a fourth project here when ready:
   // {
-  //   slug: "project-three",
+  //   slug: "project-four",
   //   title: "Project Name",
   //   meta: "Year or Role",
   //   summary: "Short project description.",
