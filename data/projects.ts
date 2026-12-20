@@ -48,7 +48,7 @@ export const projects: Project[] = [
       "Automatic email notifications with Nodemailer (Gmail SMTP): staff alert and customer confirmation for every new order, plus a daily low-stock summary email sent by a scheduled Vercel Cron job.",
     ],
     liveUrl: "https://artisan-furniture-rose.vercel.app/",
-    githubUrl: "",
+    githubUrl: "https://github.com/msadiq-dev/artisan-furniture",
   },
     {
     slug: "al-Sadie",
@@ -62,7 +62,7 @@ export const projects: Project[] = [
       "Mongoose",
       "Plain CSS",
       "Cloudinary",
-      "Claude API",
+      "Gemini API",
     ],
     highlights: [
       "Product catalogue with search, filters and a live installment calculator showing cash price, advance, monthly kist and total payable.",
@@ -72,7 +72,7 @@ export const projects: Project[] = [
       "AI assistants (advisory only, admin makes final decisions): multilingual chatbot, natural-language search, payment screenshot reader, document quality check and reminder writer.",
     ],
     liveUrl: "https://al-sadie.vercel.app/",
-    githubUrl: "",
+    githubUrl: "https://github.com/msadiq-dev/al-Sadie",
   },
   // Add a fourth project here when ready:
   // {
