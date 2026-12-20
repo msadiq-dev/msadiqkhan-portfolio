@@ -51,8 +51,8 @@ export const projects: Project[] = [
     githubUrl: "",
   },
     {
-    slug: "al-kareem",
-    title: "AL-Kareem",
+    slug: "al-Sadie",
+    title: "AL-Sadie",
     meta: "Electronics Store & Online Installment (Kist) Management System (2026)",
     summary:
       "Electronics, bikes and appliances store with online installment applications, kist payment tracking and AI assistants.",
