@@ -20,10 +20,10 @@ import type { Project } from "@/data/projects";
 
 interface ProjectCardProps {
   project: Project;
-  screenshots?: string[];
+  screenshots: string[];
 }
 
-export function ProjectCard({ project, screenshots = [] }: ProjectCardProps) {
+export function ProjectCard({ project, screenshots }: ProjectCardProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [failedImages, setFailedImages] = useState<Record<string, true>>({});
@@ -41,25 +41,7 @@ export function ProjectCard({ project, screenshots = [] }: ProjectCardProps) {
     project.demoAccount?.email?.trim() && project.demoAccount?.password?.trim()
   );
 
-  const explicitImages = Array.isArray(project.images)
-    ? Array.from(
-        new Set(
-          project.images
-            .map((src) => src.trim())
-            .filter(
-              (src) =>
-                src.length > 0 &&
-                src.startsWith("/") &&
-                !src.startsWith("//") &&
-                !src.includes("..")
-            )
-        )
-      )
-    : [];
-  const sourceScreenshots = screenshots.length > 0 ? screenshots : explicitImages;
-  const availableScreenshots = sourceScreenshots.filter(
-    (src) => !failedImages[src]
-  );
+  const availableScreenshots = screenshots.filter((src) => !failedImages[src]);
   const totalSlides = availableScreenshots.length;
   const safeIndex = totalSlides > 0 ? activeIndex % totalSlides : 0;
 
