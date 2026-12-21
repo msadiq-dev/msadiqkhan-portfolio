@@ -12,7 +12,7 @@ export function ProjectsSection() {
           <ProjectCard
             key={project.slug}
             project={project}
-            screenshots={getProjectScreenshots(project.slug)}
+            screenshots={getProjectScreenshots(project)}
           />
         ))}
       </Grid>
