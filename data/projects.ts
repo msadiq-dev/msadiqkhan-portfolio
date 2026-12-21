@@ -74,9 +74,33 @@ export const projects: Project[] = [
     liveUrl: "https://al-sadie.vercel.app/",
     githubUrl: "https://github.com/msadiq-dev/al-Sadie",
   },
-  // Add a fourth project here when ready:
+    {
+    slug: "shopai",
+    title: "ShopAI",
+    meta: "Multi-Tenant AI-Assisted E-commerce Management SaaS (2026)",
+    summary:
+      "Subscription SaaS where many independent shops get their own dashboard, public storefront, orders and customers, with a rule-based assistant and optional Gemini.",
+    techStack: [
+      "Next.js",
+      "MongoDB Atlas",
+      "Mongoose",
+      "Plain CSS",
+      "Cloudinary",
+      "Gemini API",
+    ],
+    highlights: [
+      "Multi-tenant design on one shared MongoDB database: every record carries a businessId forced through a central tenant-scoped helper, with compound indexes and cross-tenant isolation tests.",
+      "Shop owners register, create a workspace, manage categories and products with Cloudinary image uploads, and share a public storefront at /shop/[slug] with cart and guest checkout (COD or bank transfer).",
+      "Transactional checkout: server-side price recalculation, atomic stock decrement, per-shop order numbers, idempotency keys and an order status workflow with history and one-time stock restore.",
+      "Rule-based assistant in English and Roman Urdu answering from each shop's own products, FAQs and policies, with optional Gemini mode protected by an output guard, quotas and automatic fallback.",
+      "Plans and manual subscription billing with payment-request proof upload, Super Admin console, audit log, daily cron job, plan limits enforced on the server and a fully responsive plain-CSS UI (phone, tablet, desktop).",
+    ],
+    liveUrl: "https://apnakarobar.vercel.app/",
+    githubUrl: "https://github.com/msadiq-dev/apnakarobar",
+  },
+  // Add a fifth project here when ready:
   // {
-  //   slug: "project-four",
+  //   slug: "project-five",
   //   title: "Project Name",
   //   meta: "Year or Role",
   //   summary: "Short project description.",
@@ -87,3 +111,4 @@ export const projects: Project[] = [
   //   demoAccount: { email: "", password: "" },
   // },
 ];
+
