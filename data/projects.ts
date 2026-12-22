@@ -50,7 +50,7 @@ export const projects: Project[] = [
     liveUrl: "https://artisan-furniture-rose.vercel.app/",
     githubUrl: "https://github.com/msadiq-dev/artisan-furniture",
   },
-    {
+  {
     slug: "al-sadie",
     title: "AL-Sadie",
     meta: "Electronics Store & Online Installment (Kist) Management System (2026)",
@@ -74,9 +74,9 @@ export const projects: Project[] = [
     liveUrl: "https://al-sadie.vercel.app/",
     githubUrl: "https://github.com/msadiq-dev/al-Sadie",
   },
-    {
+  {
     slug: "apnakarobar",
-    title: "apnakarobar",
+    title: "ApnaKarobar",
     meta: "Multi-Tenant AI-Assisted E-commerce Management SaaS (2026)",
     summary:
       "Subscription SaaS where many independent shops get their own dashboard, public storefront, orders and customers, with a rule-based assistant and optional Gemini.",
@@ -111,4 +111,3 @@ export const projects: Project[] = [
   //   demoAccount: { email: "", password: "" },
   // },
 ];
-
