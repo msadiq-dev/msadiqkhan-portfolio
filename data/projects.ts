@@ -51,8 +51,8 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/msadiq-dev/artisan-furniture",
   },
   {
-    slug: "al-sadie",
-    title: "AL-Sadie",
+    slug: "al-kareem",
+    title: "AL-Kareem",
     meta: "Electronics Store & Online Installment (Kist) Management System (2026)",
     summary:
       "Electronics, bikes and appliances store with online installment applications, kist payment tracking and AI assistants.",
