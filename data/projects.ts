@@ -71,8 +71,8 @@ export const projects: Project[] = [
       "Admin panel with KPIs, overdue list with one-click WhatsApp reminders, daily cron job for overdue kists, reports and CSV export.",
       "AI assistants (advisory only, admin makes final decisions): multilingual chatbot, natural-language search, payment screenshot reader, document quality check and reminder writer.",
     ],
-    liveUrl: "https://al-sadie.vercel.app/",
-    githubUrl: "https://github.com/msadiq-dev/al-Sadie",
+    liveUrl: "https://alkareem-electronics.vercel.app",
+    githubUrl: "https://github.com/msadiq-dev/al-Kareem",
   },
   {
     slug: "apnakarobar",
