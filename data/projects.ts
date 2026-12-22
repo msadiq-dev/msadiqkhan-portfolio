@@ -51,7 +51,7 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/msadiq-dev/artisan-furniture",
   },
     {
-    slug: "al-sadie",
+    slug: "al-Sadie",
     title: "AL-Sadie",
     meta: "Electronics Store & Online Installment (Kist) Management System (2026)",
     summary:
@@ -76,7 +76,7 @@ export const projects: Project[] = [
   },
     {
     slug: "apnakarobar",
-    title: "ShopAI",
+    title: "apnakarobar",
     meta: "Multi-Tenant AI-Assisted E-commerce Management SaaS (2026)",
     summary:
       "Subscription SaaS where many independent shops get their own dashboard, public storefront, orders and customers, with a rule-based assistant and optional Gemini.",
