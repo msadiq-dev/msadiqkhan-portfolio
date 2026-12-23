@@ -85,7 +85,7 @@ export const projects: Project[] = [
     techStack: [
       "React",
       "Vite",
-      "Express.js",
+      "Next.js",
       "Node.js",
       "MongoDB Atlas",
       "Mongoose",
