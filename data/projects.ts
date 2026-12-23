@@ -75,28 +75,32 @@ export const projects: Project[] = [
     githubUrl: "https://github.com/msadiq-dev/al-Kareem",
   },
   {
-    slug: "apnakarobar",
-    title: "ApnaKarobar",
+    slug: "munaflo",
+    title: "Munaflo",
     meta: "Multi-Tenant AI-Assisted E-commerce Management SaaS (2026)",
     summary:
-      "Subscription SaaS where many independent shops get their own dashboard, public storefront, orders and customers, with a rule-based assistant and optional Gemini.",
+      "Keep your business flowing: a subscription SaaS where many independent shops get their own dashboard, public storefront, orders and customers, with a rule-based assistant and optional Gemini.",
+    // Stack taken from the running project (Express server + Vite + React + Mongoose).
+    // If you move Munaflo to Next.js or add Cloudinary uploads later, update this list.
     techStack: [
-      "Next.js",
+      "React",
+      "Vite",
+      "Express.js",
+      "Node.js",
       "MongoDB Atlas",
       "Mongoose",
       "Plain CSS",
-      "Cloudinary",
       "Gemini API",
     ],
     highlights: [
-      "Multi-tenant design on one shared MongoDB database: every record carries a businessId forced through a central tenant-scoped helper, with compound indexes and cross-tenant isolation tests.",
-      "Shop owners register, create a workspace, manage categories and products with Cloudinary image uploads, and share a public storefront at /shop/[slug] with cart and guest checkout (COD or bank transfer).",
+      "Multi-tenant design on one shared MongoDB database: every record carries a businessId forced through a central tenant-scoped helper, with compound indexes and automated cross-tenant isolation tests.",
+      "Shop owners register, create a workspace, manage categories and products, and share a clean public storefront link (munaflo.com/yourshop) with cart and guest checkout (COD or bank transfer).",
       "Transactional checkout: server-side price recalculation, atomic stock decrement, per-shop order numbers, idempotency keys and an order status workflow with history and one-time stock restore.",
-      "Rule-based assistant in English and Roman Urdu answering from each shop's own products, FAQs and policies, with optional Gemini mode protected by an output guard, quotas and automatic fallback.",
-      "Plans and manual subscription billing with payment-request proof upload, Super Admin console, audit log, daily cron job, plan limits enforced on the server and a fully responsive plain-CSS UI (phone, tablet, desktop).",
+      "Rule-based assistant in English and Roman Urdu answering only from each shop's own products, FAQs and policies, with an optional Gemini mode protected by an output guard, quotas and automatic fallback.",
+      "Plans and manual subscription billing with payment-request proof, a hardened Super Admin console (lockout, optional 2FA, audit log), plan limits and expiry enforced on the server, and a fully responsive plain-CSS UI for phone, tablet and desktop.",
     ],
-    liveUrl: "https://apnakarobar.vercel.app/",
-    githubUrl: "https://github.com/msadiq-dev/apnakarobar",
+    liveUrl: "https://munaflo.vercel.app/",
+    githubUrl: "https://github.com/msadiq-dev/munaflo",
   },
   // Add a fifth project here when ready:
   // {
