@@ -48,4 +48,13 @@ export const certificates: CertificationItem[] = [
     file: "/certificates/act-ai.pdf",
     verifyUrl: "https://actai.aiskillbridge.pk/verify",
   },
+  {
+    certificate: "Experience Certificate — Associate MERN Stack Developer",
+    issuer: "Falcon Softwares",
+    date: "Mar 2026 to Oct 2026",
+    certificateNumber: "FS/2026/ASD/01",
+    topics:
+      "MongoDB, Express.js, React.js, Node.js, RESTful APIs, responsive user interfaces, database models, debugging, testing, code maintenance, and deployment",
+    file: "/certificates/my-cert.pdf",
+  },
 ];
